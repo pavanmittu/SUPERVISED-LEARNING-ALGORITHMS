@@ -1,0 +1,1 @@
+A comprehensive collection of supervised learning algorithms covering both regression and classification techniques. This repository includes implementations of widely used models such as linear models, decision trees, support vector machines, k-nearest neighbors, ensemble methods, and more, along with examples and evaluations.
